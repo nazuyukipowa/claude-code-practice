@@ -1,0 +1,27 @@
+{
+  "profile": {
+    "name": "小北真大",
+    "age": 30,
+    "gender": "男性",
+    "height": 178.0,
+    "weight": 60.0,
+    "activity_level": "2",
+    "target_calories": 2167
+  },
+  "logs": {
+    "2026-04-25": {
+      "meals": [
+        {
+          "food": "食パン",
+          "amount": 60.0,
+          "unit": "g",
+          "calories": 158.4,
+          "meal_type": "朝食",
+          "time": "10:56"
+        }
+      ],
+      "total_calories": 158.4
+    }
+  },
+  "custom_foods": {}
+}
